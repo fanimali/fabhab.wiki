@@ -1,5 +1,6 @@
 ##  Reference:
 
+http://www.pi-in-the-sky.com/data/uploads/pits-manual.pdf
 http://www.pi-in-the-sky.com/
 
 Pi-In-The-Sky manual: pits-manual.pdf (http://www.pi-in-the-sky.com/data/uploads/pits-manual.pdf)
@@ -41,11 +42,11 @@ Make sure to run the fldigi in HAB mode (there are 2 executables in the installa
 
 Use this page to configure fldigi: http://www.pi-in-the-sky.com/index.php?id=decoding-with-dl-fldigi
 
-
-
 Important
 If you have a monitor connected to the Pi via HDMI, this will prevent APRS from working (it
 redirects the sound output to HDMI instead of PWM). So, if the APRS signal is just a
 carrier with no modulation, remove the HDMI cable and reboot. Or (we have yet to test
 this) you can achieve the same by using raspi-config to direct audio to the audio jack
 instead of HDMI.
+
+Lora raspberryPi hostname has been renamed lorafabhab
