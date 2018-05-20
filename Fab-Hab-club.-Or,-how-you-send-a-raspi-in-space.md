@@ -49,17 +49,22 @@ Lora raspberryPi hostname has been renamed lorafabhab
 ## Capture the radio signals on your laptop
 
 We used CubicSDR (https://cubicsdr.com/) for tuning the radio dongle NooElec R820T SDR
-We used VB Virtual Audio Cable (https://www.vb-audio.com/Cable/) to pipe the audio captured with CubicSDR to the Default Playback device to FL-digi, for decoding the signal.
+We used VB Audio Virtual Cable (https://www.vb-audio.com/Cable/) to pipe the audio captured with CubicSDR to the Default Playback device to FL-digi, for decoding the signal.
 We used FL-digi (http://www.w1hkj.com/) in HAB mode as per the manual above.
+
+So CubicSDR should be set on USB and USB settings> Audio Out should be set to Cable Input (VB-Audio Virtual Cable) so that the audio is piped through to fl-digi which must be configured in DL Client> Configure>Audio to capture from AVC.
+It is important that in CubicSDR the tuning is done so that the 2 little peaks of the radio signals coming from the payload are both covered.
+It could take some time to tune, but fl-digi will show nice waterfalls with some red areas, which are the areas with highest signal intensity.
 
 ## Why it took quite a few days to get this clear in our heads and make it work
 
-We spent quite some time figuring how to tune the signal in CubicSDR. The waterfalls are those tracks of signal that you see tracing down your screen.
-Then we got really stuck because Virtual Audio Cable wasn't configured correctly. So, what happened is that we could see a signal waterfall in fl-digi but it wasn't coming from the Virtual Audio Cable but from the microphone directly. Therefore the signal was disturbed and only incidentally we could see the callsign of our payload.
+We spent quite some time figuring out how to tune the signal in CubicSDR. The waterfalls are those tracks of signal that you see tracing down your screen.
+Then we got really stuck because Audio Virtual Cable wasn't configured correctly. So, what happened is that we could see a signal waterfall in fl-digi but it wasn't coming from the AVC but from the microphone directly. Therefore the signal was disturbed and only incidentally we could see the callsign of our payload.
 
 So, the settings that we did to make the Virtual Audio cable work was the following:
 * install Virtual Audio Cable
 * configure VAC as default playback in Sound>Playback Devices
 * in Sound>Recording devices, right-click on VAC and select properties. Then under Listen, tick Listen to this device and click OK.
 
+If you get stuck, check fl-digi that should show a signal waterfall even when the volume of the laptop soud is set to zero (so even when you don't physically hear any noise/whistling).
 
