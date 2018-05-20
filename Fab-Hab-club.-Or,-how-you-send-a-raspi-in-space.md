@@ -30,9 +30,7 @@ payload=CHANGEME changed to FABHAB
 
 Installed on the base laptop the software for the Radio Receiver (SDR): https://airspy.com/download/
 
-Follow instructions here (https://ukhas.org
-
-.uk/guides:sdr_tracker) to make the SDR software recognise and install the SDR dongle.
+Follow instructions here (https://ukhas.org.uk/guides:sdr_tracker) to make the SDR software recognise and install the SDR dongle.
 
 Then folow instructions to find the signal and optimise the SDR#.
 
